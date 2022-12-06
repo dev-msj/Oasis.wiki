@@ -1,9 +1,11 @@
-* 인문학 서적 추천 및 독후감 공유 sns. <br>
+### 프로젝트 컨셉
+인문학 서적 추천 및 독후감 공유 sns. <br>
  여기서 토론이나 정보를 얻어가지 않으며, 생각할 수 있는 키워드나 주제만 얻어가는 것이 목적.
 
-* Front-end :  React.js 앱. 프로그레시브 웹앱
+### Front-end
+ React.js 앱. 프로그레시브 웹앱
 
-* Back-end
+### Back-end
   1. 도커
   2. 보안(spring security, https)
   3. 프록시 서버로 캐싱 및 로드 밸런싱 - 보안, 트래픽 분산 - Nginx 활용
