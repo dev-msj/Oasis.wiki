@@ -53,9 +53,10 @@ Query String : key={인증키}&categoryId={카테고리}&output=json
 
 ## 배치 구조
 
-<img width="1201" alt="스크린샷 2022-12-15 오후 6 30 49" src="https://user-images.githubusercontent.com/43961064/207823738-9100740c-90c4-4ca1-9e9c-e9763187cb47.png">
+<img width="684" alt="스크린샷 2022-12-18 오전 4 53 17" src="https://user-images.githubusercontent.com/43961064/208263861-af5bc2de-d1e3-48db-9fe1-0481b658ba6b.png">
 
 * 인터파크에서 제공하는 책 데이터 추가/변경/삭제로 인해 API 결과값이 변경될 가능성이 있다. 그래서 파일에 검색된 책 목록들을 저장하여 빠르게 처리할 수 있도록 한다.
+* 배치주기는 1일로 한다.
 
 ### 카테고리별 책 검색 진행 상황에 저장할 정보
 
