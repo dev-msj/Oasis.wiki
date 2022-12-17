@@ -1,0 +1,12 @@
+### BOOK_LIST
+
+| TITLE(PK) | AUTHOR(PK) | PUBLISHER | PUBLISH_DATE | IMAGE_URL | DESCRIPTION | CATEGORY_ID |
+| :--: | :--: | :--: | :--: | :--: | :--: | :--: |
+| VARCHAR(50) | VARCHAR(20) | VARCHAR(20) | DATE | VARCHAR(50) | VARCHAR(500) | NUMBER |
+
+
+### BATCH_PROGRESS
+
+| BATCH_TYPE | SEARCH_WORD | TOTAL_PAGE | PROGRESS_PAGE | BATCH_STATE |
+| :--: | :--: | :--: | :--: | :--: |
+| VARCHAR(6) | VARCHAR(3) | NUMBER | NUMBER | CHAR(1) |
