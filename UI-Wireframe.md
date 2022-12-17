@@ -9,3 +9,10 @@
 ## 홈
 
 <img width="520" alt="스크린샷 2022-12-18 오전 6 12 40" src="https://user-images.githubusercontent.com/43961064/208266158-d8de277c-3016-4df1-b382-ee5b1ef00df2.png">
+
+## 피드
+
+### 게시글 목록, 좋아요, 차단
+
+<img width="1016" alt="스크린샷 2022-12-18 오전 6 15 54" src="https://user-images.githubusercontent.com/43961064/208266265-78f36985-3158-454e-9246-391b4b009997.png">
+
