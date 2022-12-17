@@ -1,6 +1,6 @@
 ## 전체 피드 보기
 
-<img width="960" alt="스크린샷 2022-12-14 오후 8 14 15" src="https://user-images.githubusercontent.com/43961064/207581018-eab87719-958e-4fc7-8967-7a5d83675aca.png">
+<img width="684" alt="스크린샷 2022-12-16 오후 7 44 49" src="https://user-images.githubusercontent.com/43961064/208254297-6224b160-c84f-41d9-b8a1-3c8b67350ecd.png">
 
 
 ### 조회 명령어
@@ -8,13 +8,13 @@
 * 최초 조회
 
 ```
-xrange Key ID - + Count N
+zrangebyscore Key -inf +inf limit 0, N
 ```
 
 * 일반 조회
 
 ```
-xrange Key ID - {Oldest ID} Count N
+zrangebyscore Key -inf +{Oldest Score} limit 0, N
 ```
 
 <br>
