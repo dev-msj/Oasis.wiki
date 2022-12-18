@@ -14,8 +14,13 @@
 
 ### 게시글 목록, 좋아요, 차단
 
-<img width="1043" alt="스크린샷 2022-12-18 오후 7 14 16" src="https://user-images.githubusercontent.com/43961064/208292579-71ede8ce-85a2-42ef-b1d1-ac664afca0c3.png">
+<img width="1040" alt="스크린샷 2022-12-18 오후 7 47 29" src="https://user-images.githubusercontent.com/43961064/208294077-77751f8f-56c5-4aea-a085-318c3f823c62.png">
 
 ### 댓글
 
-<img width="769" alt="스크린샷 2022-12-18 오후 7 03 50" src="https://user-images.githubusercontent.com/43961064/208292430-42967dc0-9f0c-4f9b-86d7-37925404e85f.png">
+<img width="757" alt="스크린샷 2022-12-18 오후 7 47 51" src="https://user-images.githubusercontent.com/43961064/208294082-56fda41f-3200-4e21-8b15-0945b7f3dd00.png">
+
+
+## 팔로잉 추천
+
+<img width="510" alt="스크린샷 2022-12-18 오후 7 42 40" src="https://user-images.githubusercontent.com/43961064/208294092-2efb2dde-130f-485d-b77c-362b28ab2d3b.png">
