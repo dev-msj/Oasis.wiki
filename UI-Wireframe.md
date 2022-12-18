@@ -23,4 +23,5 @@
 
 ## 팔로잉 추천
 
-<img width="510" alt="스크린샷 2022-12-18 오후 7 42 40" src="https://user-images.githubusercontent.com/43961064/208294092-2efb2dde-130f-485d-b77c-362b28ab2d3b.png">
+<img width="510" alt="스크린샷 2022-12-18 오후 7 51 17" src="https://user-images.githubusercontent.com/43961064/208294253-b1ead39e-7c0c-4cea-bee1-8a515b71a23d.png">
+
