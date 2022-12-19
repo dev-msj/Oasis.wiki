@@ -33,4 +33,8 @@
 
 <img width="227" alt="스크린샷 2022-12-19 오후 9 06 54" src="https://user-images.githubusercontent.com/43961064/208422547-ea3d2d11-e113-422c-bab2-85f2e801959a.png">
 
+## 새 글 작성하기
+
+<img width="222" alt="스크린샷 2022-12-19 오후 9 21 36" src="https://user-images.githubusercontent.com/43961064/208425177-f661c7b3-b1ea-4b07-9c05-f71c46382e37.png">
+
 
