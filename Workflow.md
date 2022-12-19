@@ -38,3 +38,10 @@ zrangebyscore Key -inf +{Oldest Score} limit 0, N
 
 <img width="790" alt="스크린샷 2022-12-20 오전 1 10 59" src="https://user-images.githubusercontent.com/43961064/208469900-c2227b7e-5c95-4e9e-bb24-09ab090e72a9.png">
 
+### 기본 절차
+
+<img width="781" alt="스크린샷 2022-12-20 오전 2 42 39" src="https://user-images.githubusercontent.com/43961064/208487234-2fe1f384-3490-455c-bedc-2e46fe977bd3.png">
+
+### Google API
+
+<img width="1168" alt="스크린샷 2022-12-20 오전 2 41 19" src="https://user-images.githubusercontent.com/43961064/208487036-aeafb414-1d06-4082-89ed-9c9938d639ea.png">
