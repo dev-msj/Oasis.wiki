@@ -32,3 +32,9 @@ zrangebyscore Key -inf +{Oldest Score} limit 0, N
 
   1. 최초 요청으로부터 과거 데이터를 Redis로부터 꺼내온다.
   2. Redis에 더이상 데이터가 없다면, 마지막 데이터 날짜를 기준으로 과거의 데이터를 db로부터 가져온다.
+
+
+## 회원가입
+
+<img width="790" alt="스크린샷 2022-12-20 오전 1 10 59" src="https://user-images.githubusercontent.com/43961064/208469900-c2227b7e-5c95-4e9e-bb24-09ab090e72a9.png">
+
