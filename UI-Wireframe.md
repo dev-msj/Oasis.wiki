@@ -28,3 +28,9 @@
 ## 프로필 보기
 
 <img width="1046" alt="스크린샷 2022-12-19 오후 7 13 42" src="https://user-images.githubusercontent.com/43961064/208402140-ac09417a-8601-4fbb-bd76-f248a7ee7b0f.png">
+
+## 알림
+
+<img width="227" alt="스크린샷 2022-12-19 오후 9 06 54" src="https://user-images.githubusercontent.com/43961064/208422547-ea3d2d11-e113-422c-bab2-85f2e801959a.png">
+
+
