@@ -29,3 +29,8 @@
   5. DB Replication - 트래픽 부하 분산
   6. JWT
   7. 애자일
+
+
+## Architecture
+
+<img width="683" alt="스크린샷 2022-12-20 오후 3 16 12" src="https://user-images.githubusercontent.com/43961064/208596882-b0cefd94-d99e-423f-9fb1-d16306a4c01e.png">
