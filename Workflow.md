@@ -1,6 +1,7 @@
 ## 회원가입
 
-<img width="1164" alt="스크린샷 2022-12-20 오후 2 37 04" src="https://user-images.githubusercontent.com/43961064/208591907-3eada67a-2bed-4e95-be8c-84ac81ede3dc.png">
+<img width="1158" alt="스크린샷 2022-12-20 오후 5 43 44" src="https://user-images.githubusercontent.com/43961064/208622818-9f2aa04c-c566-44b3-829a-0ba9afdceb71.png">
+
 
 ## 토큰 관리
 
@@ -10,19 +11,19 @@
 
 ### Google API
 
-<img width="1168" alt="스크린샷 2022-12-20 오전 2 41 19" src="https://user-images.githubusercontent.com/43961064/208487036-aeafb414-1d06-4082-89ed-9c9938d639ea.png">
+<img width="1173" alt="스크린샷 2022-12-20 오후 5 42 36" src="https://user-images.githubusercontent.com/43961064/208622864-31bbc6aa-fe37-456e-a88a-d67f656269dc.png">
 
 
 ## 로그인 및 비밀번호 찾기
 
-<img width="947" alt="스크린샷 2022-12-20 오후 2 51 09" src="https://user-images.githubusercontent.com/43961064/208593652-1ef2064d-ddec-473f-bf76-f0c95308457e.png">
+<img width="957" alt="스크린샷 2022-12-20 오후 5 39 22" src="https://user-images.githubusercontent.com/43961064/208622958-19848d45-82ac-47c2-bbd7-2ad09d1d70b2.png">
 
 
 ## 피드
 
 ### 게시물 보기
 
-<img width="1153" alt="스크린샷 2022-12-20 오후 3 09 53" src="https://user-images.githubusercontent.com/43961064/208597327-d35b32ee-5f46-4d25-9dea-f47156898038.png">
+<img width="1304" alt="스크린샷 2022-12-20 오후 5 47 53" src="https://user-images.githubusercontent.com/43961064/208623689-4a130cbd-768f-45b2-9f4e-573a297f7820.png">
 
 ### 게시물 작성 및 수정하기
 
@@ -33,7 +34,7 @@
 
 ### 작성하기
 
-<img width="1140" alt="스크린샷 2022-12-20 오후 5 11 37" src="https://user-images.githubusercontent.com/43961064/208616280-697808ef-6798-4a92-8b21-a01836f4e440.png">
+<img width="1151" alt="스크린샷 2022-12-20 오후 5 46 43" src="https://user-images.githubusercontent.com/43961064/208623443-a6e30d2a-188e-4ba7-a78f-499a321e5fdf.png">
 
 ### 댓글 로드 및 삭제하기
 
