@@ -45,3 +45,8 @@ zrangebyscore Key -inf +{Oldest Score} limit 0, N
 ### Google API
 
 <img width="1168" alt="스크린샷 2022-12-20 오전 2 41 19" src="https://user-images.githubusercontent.com/43961064/208487036-aeafb414-1d06-4082-89ed-9c9938d639ea.png">
+
+## 로그인 및 비밀번호 찾기
+
+<img width="947" alt="스크린샷 2022-12-20 오후 2 51 09" src="https://user-images.githubusercontent.com/43961064/208593652-1ef2064d-ddec-473f-bf76-f0c95308457e.png">
+
