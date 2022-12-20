@@ -19,6 +19,11 @@
 <img width="957" alt="스크린샷 2022-12-20 오후 5 39 22" src="https://user-images.githubusercontent.com/43961064/208622958-19848d45-82ac-47c2-bbd7-2ad09d1d70b2.png">
 
 
+## 홈
+
+<img width="1142" alt="스크린샷 2022-12-20 오후 9 23 11" src="https://user-images.githubusercontent.com/43961064/208666449-34f61f90-2185-43dd-a0ce-19d9087f587b.png">
+
+
 ## 피드
 
 ### 게시물 보기
