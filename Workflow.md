@@ -36,7 +36,7 @@ zrangebyscore Key -inf +{Oldest Score} limit 0, N
 
 ## 회원가입
 
-<img width="789" alt="스크린샷 2022-12-20 오전 2 47 48" src="https://user-images.githubusercontent.com/43961064/208488225-f433132f-e15b-46f2-a66d-a8d663cad7d9.png">
+<img width="1164" alt="스크린샷 2022-12-20 오후 2 37 04" src="https://user-images.githubusercontent.com/43961064/208591907-3eada67a-2bed-4e95-be8c-84ac81ede3dc.png">
 
 ### 기본 절차
 
