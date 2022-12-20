@@ -44,3 +44,8 @@
 ## 팔로잉 추천
 
 <img width="818" alt="스크린샷 2022-12-20 오후 7 11 11" src="https://user-images.githubusercontent.com/43961064/208641767-7663459e-0ad9-47f0-a9ba-cc90d4cdec46.png">
+
+
+## 프로필 보기
+
+<img width="1159" alt="스크린샷 2022-12-20 오후 7 18 13" src="https://user-images.githubusercontent.com/43961064/208643285-a60e2fa0-44ca-4afa-86f6-2b2477fefa62.png">
