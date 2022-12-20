@@ -24,6 +24,10 @@
 
 <img width="1153" alt="스크린샷 2022-12-20 오후 3 09 53" src="https://user-images.githubusercontent.com/43961064/208597327-d35b32ee-5f46-4d25-9dea-f47156898038.png">
 
+### 게시물 작성 및 수정하기
+
+<img width="966" alt="스크린샷 2022-12-20 오후 5 26 08" src="https://user-images.githubusercontent.com/43961064/208619077-9e86142f-044d-4512-90ed-15a602410576.png">
+
 
 ## 댓글
 
