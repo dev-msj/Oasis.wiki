@@ -79,21 +79,21 @@
   * method : POST
   * url : /book/insert
   * param : access-token, title, author, publisher, publish_date, image_url, description, category_id
-  * return : book_array
+  * return : -
 
 ### Introduce
 
   * method : POST
   * url : /book/intro
   * param : access-token, content_type[new_book | best_seller | recommend]
-  * return : book_array
+  * return : book_array(title, author, publisher, publish_date, image_url, description, category_id)
 
 ### Book Search
 
   * method : POST
   * url : /book/search
   * param : access-token, title
-  * return : book_array
+  * return : book_array(title, author, publisher, image_url)
 
 
 ## Feed
