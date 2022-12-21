@@ -103,14 +103,14 @@
   * method : POST
   * url : /feed/{all | interest | user}
   * param : access-token, email
-  * return : feed_array
+  * return : feed_array(title, author, publisher, publish_date, image_url, description, category_id, report)
 
-### 게시물 보기
+### 게시물 수정
 
-  * method : POST
-  * url : /feed/post
-  * param : access-token, post_id
-  * return : feed_array
+  * method : PATCH
+  * url : /feed/update
+  * param : access-token, post_id, report
+  * return : -
 
 ## Follow
 
