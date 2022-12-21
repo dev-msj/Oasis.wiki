@@ -1,0 +1,173 @@
+## 기본 옵션
+
+* prefix : /api/{version}/
+* data-type : json
+
+## Account
+
+### 중복 체크
+
+  * method : GET
+  * url : /account/duplicate/{email | nickname}
+  * param : email, nickname
+  * return : true, false
+
+### 가입 요청
+
+  * method : POST
+  * url : /account/join
+  * param : email, nickname, password(encryption), introduce, category_id_array
+  * return : access-token, refreh-token
+
+### 가입 요청(Social API)
+
+  * method : POST
+  * url : /account/join/social
+  * param : email, nickname, introduce, category_id_array
+  * return : access-token, refreh-token
+
+### 정보 요청
+
+  * method : POST
+  * url : /account/info
+  * param : email, access-token
+  * return : nickname, introduce, category_id_array, access-token
+
+### 정보 수정
+
+  * method : PATCH
+  * url : /account/modify
+  * param : email, introduce, category_id_array, access-token
+  * return : -
+
+### 비밀번호 찾기
+
+  * method : POST
+  * url : /account/find
+  * param : access-token, email
+  * return : true, false
+
+
+## Auth
+
+### 기본 로그인
+
+  * method : POST
+  * url : /auth/login
+  * param : email, password(encryption)
+  * return : access-token, refresh-token
+
+### token 인증
+
+  * method : POST
+  * url : /auth/token
+  * param : access-token
+  * return : true, false
+
+### token 재발급
+
+  * method : POST
+  * url : /auth/token/refresh
+  * param : access-token, refresh-token
+  * return : access-token, refresh-token
+
+
+## Book
+
+### Insert
+
+  * method : POST
+  * url : /book/insert
+  * param : access-token, title, author, publisher, publish_date, image_url, description, category_id
+  * return : book_array
+
+### Introduce
+
+  * method : POST
+  * url : /book/intro
+  * param : access-token, content_type[new_book | best_seller | recommend]
+  * return : book_array
+
+### Book Search
+
+  * method : POST
+  * url : /book/search
+  * param : access-token, title
+  * return : book_array
+
+
+## Feed
+
+  * method : POST
+  * url : /feed/{all | interest | user}
+  * param : access-token, email
+  * return : feed_array
+
+
+## Follow
+
+### 추천
+
+  * method : POST
+  * url : /follow/suggest
+  * param : access-token, email
+  * return : user_array(email[hidden], nickname, avatar_url)
+
+### 팔로잉
+
+  * method : POST
+  * url : /follow/following
+  * param : access-token, my_email, following_email
+  * return : -
+
+### 팔로잉 취소
+
+  * method : POST
+  * url : /follow/following/cancel
+  * param : access-token, my_email, following_email
+  * return : -
+
+### 추천 제외 목록
+
+  * method : POST
+  * url : /follow/no-suggest
+  * param : access-token, email
+  * return : user_array(email[hidden], nickname, avatar_url)
+
+### 추천 제외 추가
+
+  * method : POST
+  * url : /follow/no-suggest/add
+  * param : access-token, my_email, suggested_user_email
+  * return : -
+
+### 추천 제외 삭제
+
+  * method : POST
+  * url : /follow/no-suggest/remove
+  * param : access-token, my_email, suggested_user_email
+  * return : -
+
+
+## Black List
+
+### 차단 목록
+
+  * method : POST
+  * url : /account/black_list
+  * param : access-token, email
+  * return : user_array(email[hidden], nickname, avatar_url)
+
+### 차단 목록 추가
+
+  * method : POST
+  * url : /account/black_list/add
+  * param : access-token, my_email, black_list_email
+  * return : -
+
+### 차단 목록 삭제
+
+  * method : DELETE
+  * url : /account/black_list/remove
+  * param : access-token, my_email, black_list_email
+  * return : -
