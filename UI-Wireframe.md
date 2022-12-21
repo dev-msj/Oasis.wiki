@@ -26,13 +26,16 @@
 
 <img width="510" alt="스크린샷 2022-12-18 오후 7 51 17" src="https://user-images.githubusercontent.com/43961064/208294253-b1ead39e-7c0c-4cea-bee1-8a515b71a23d.png">
 
+
 ## 프로필 보기
 
-<img width="1046" alt="스크린샷 2022-12-19 오후 7 13 42" src="https://user-images.githubusercontent.com/43961064/208402140-ac09417a-8601-4fbb-bd76-f248a7ee7b0f.png">
+<img width="1042" alt="스크린샷 2022-12-21 오후 6 38 06" src="https://user-images.githubusercontent.com/43961064/208873167-14408df7-4c1b-43f0-a5ea-eeba6b56e3cb.png">
+
 
 ## 알림
 
 <img width="227" alt="스크린샷 2022-12-19 오후 9 06 54" src="https://user-images.githubusercontent.com/43961064/208422547-ea3d2d11-e113-422c-bab2-85f2e801959a.png">
+
 
 ## 새 글 작성하기
 
