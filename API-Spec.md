@@ -109,42 +109,42 @@
 ### 추천
 
   * method : POST
-  * url : /follow/suggest
+  * url : /follow
   * param : access-token, email
   * return : user_array(email[hidden], nickname, avatar_url)
 
 ### 팔로잉
 
   * method : POST
-  * url : /follow/following
+  * url : /follow/add
   * param : access-token, my_email, following_email
   * return : -
 
 ### 팔로잉 취소
 
   * method : POST
-  * url : /follow/following/cancel
+  * url : /follow/remove
   * param : access-token, my_email, following_email
   * return : -
 
 ### 추천 제외 목록
 
   * method : POST
-  * url : /follow/no-suggest
+  * url : /follow/no_suggest
   * param : access-token, email
   * return : user_array(email[hidden], nickname, avatar_url)
 
 ### 추천 제외 추가
 
   * method : POST
-  * url : /follow/no-suggest/add
+  * url : /follow/no_suggest/add
   * param : access-token, my_email, suggested_user_email
   * return : -
 
 ### 추천 제외 삭제
 
   * method : POST
-  * url : /follow/no-suggest/remove
+  * url : /follow/no_suggest/remove
   * param : access-token, my_email, suggested_user_email
   * return : -
 
@@ -154,20 +154,20 @@
 ### 차단 목록
 
   * method : POST
-  * url : /account/black_list
+  * url : /black_list
   * param : access-token, email
   * return : user_array(email[hidden], nickname, avatar_url)
 
 ### 차단 목록 추가
 
   * method : POST
-  * url : /account/black_list/add
+  * url : /black_list/add
   * param : access-token, my_email, black_list_email
   * return : -
 
 ### 차단 목록 삭제
 
   * method : DELETE
-  * url : /account/black_list/remove
+  * url : /black_list/remove
   * param : access-token, my_email, black_list_email
   * return : -
