@@ -8,7 +8,8 @@
 
 ## 홈
 
-<img width="520" alt="스크린샷 2022-12-18 오전 6 12 40" src="https://user-images.githubusercontent.com/43961064/208266158-d8de277c-3016-4df1-b382-ee5b1ef00df2.png">
+<img width="498" alt="스크린샷 2022-12-21 오후 5 12 59" src="https://user-images.githubusercontent.com/43961064/208853796-33285445-674b-4a74-8f9c-bfc3fbad60e5.png">
+
 
 ## 피드
 
