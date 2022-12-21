@@ -98,11 +98,19 @@
 
 ## Feed
 
+### 게시물 목록
+
   * method : POST
   * url : /feed/{all | interest | user}
   * param : access-token, email
   * return : feed_array
 
+### 게시물 보기
+
+  * method : POST
+  * url : /feed/post
+  * param : access-token, post_id
+  * return : feed_array
 
 ## Follow
 
