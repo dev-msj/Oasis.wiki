@@ -1,6 +1,6 @@
 ## ERD
 
-<img width="1469" alt="스크린샷 2023-01-04 오전 12 24 03" src="https://user-images.githubusercontent.com/43961064/210387460-c8e81a7a-e587-4826-abf7-373943eb24c4.png">
+<img width="1541" alt="스크린샷 2023-01-04 오후 3 42 21" src="https://user-images.githubusercontent.com/43961064/210498551-a734a326-e38f-4d46-ae4d-0869f48a0d08.png">
 
 ### One to Many Relation ID
 
@@ -26,8 +26,8 @@
 
 #### FEED_COMMENT
 
-* COMMENT_SOURCE_ID : 댓글 대상 FEED_ID.
-* REPLY_SOURCE_ID : 답글 대상 FEED_COMMENT_ID
+* FEED_ID : 댓글 대상 FEED_ID.
+* REPLY_FEED_COMMENT_ID : 답글 대상 FEED_COMMENT_ID
 
 #### BATCH_PROGRESS
 
