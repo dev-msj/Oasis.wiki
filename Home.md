@@ -33,4 +33,4 @@
 
 ## Architecture
 
-<img width="1599" alt="스크린샷 2023-01-04 오후 3 55 49" src="https://user-images.githubusercontent.com/43961064/210500389-ed741602-bd78-40e1-89bc-d38346ae68ad.png">
+<img width="1599" alt="스크린샷 2023-01-04 오후 4 01 52" src="https://user-images.githubusercontent.com/43961064/210501201-89a4f0ff-ab15-41f2-960c-39895755c9b3.png">
