@@ -24,7 +24,7 @@ String searchWord = Normalizer.normalize(keyword, Normalizer.Form.NFC);
 ```
 
 
-## 신간 도서
+## 추천/신간/베스트 도서
 
 URL : http://book.interpark.com/api/newBook.api<br>
 Query String : key={인증키}&categoryId={카테고리}&output=json
