@@ -18,6 +18,10 @@
 
 ### Column Description
 
+#### BOOK_SUGGESTION
+
+* SUGGESTION_TYPE : NewBook/BestSeller/Recommend 중 Home 화면에 제공할 데이터 타입.
+
 #### USER_RELATION
 
 * RELATION_USER : User와 Follower/Black List/Not Suggest 중 하나의 관계를 가진 User의 UID
