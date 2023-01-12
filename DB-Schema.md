@@ -7,7 +7,6 @@
 > "{Table Type}_" + Nickname + Sequence Number
 
 * U : USER_INFO
-* UC : USER_CATEGORY
 * F : FEED
 * FC : FEED_COMMENT
 
