@@ -1,6 +1,6 @@
 ## ERD
 
-<img width="1382" alt="스크린샷 2023-01-12 오후 4 39 55" src="https://user-images.githubusercontent.com/43961064/212006700-52d59ef4-b5e0-492c-a0a2-074520809100.png">
+<img width="1190" alt="스크린샷 2023-01-17 오후 10 24 22" src="https://user-images.githubusercontent.com/43961064/212910395-90d1922c-82f3-4ad0-ba4c-c7f96d7eaf0c.png">
 
 ### One to Many Relation ID
 
@@ -10,17 +10,19 @@
 * F : FEED
 * FC : FEED_COMMENT
 
-<br>
-
-> "B_" + Sequence Number
-
-* B : BOOK_LIST
-
 ### Column Description
+
+#### BOOK_LIST
+
+* BOOK_ID : ISBN(국제표준도서번호 - 책에 부여되는 일종의 주민번호)
 
 #### BOOK_SUGGESTION
 
 * SUGGESTION_TYPE : NewBook/BestSeller/Recommend 중 Home 화면에 제공할 데이터 타입.
+
+#### USER_INFO
+
+* UID : User Email
 
 #### USER_RELATION
 
