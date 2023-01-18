@@ -22,13 +22,12 @@
  React.js 앱. 프로그레시브 웹앱
 
 ## Back-end
-  1. 도커
-  2. 보안(spring security, https)
-  3. 프록시 서버로 캐싱 및 로드 밸런싱 - 보안, 트래픽 분산 - Nginx 활용
-  4. Jenkins(pipeline) -CI
-  5. DB Replication - 트래픽 부하 분산
-  6. JWT
-  7. 애자일
+  1. 보안(spring security, https)
+  2. 프록시 서버로 캐싱 및 로드 밸런싱 - 보안, 트래픽 분산 - Nginx 활용
+  3. Jenkins(pipeline) -CI
+  4. DB Replication - 트래픽 부하 분산
+  5. JWT
+  6. 애자일
 
 
 ## Architecture
